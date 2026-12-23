@@ -1,17 +1,22 @@
 {
-  "generado_en": "2026-12-21T11:23:13",
+  "generado_en": "2026-12-23T11:02:01",
   "carpeta": "D:\\Universidad\\Ing. Sistemas\\10mo Semestre\\Tesis\\Trabajo Segundario",
-  "total_archivos": 34,
+  "total_archivos": 37,
   "archivos": [
     {
+      "archivo": ".gitignore",
+      "bytes": 139,
+      "sha256": "38c5ea48805300c73ae042dc3e6b5d61f8b2c1b662f8eedbcefdfe731a166a7c"
+    },
+    {
       "archivo": "README.md",
-      "bytes": 1875,
-      "sha256": "6323619259d8ebde9514a50352767a27d8e8774d036a21790f52ae461c3cb165"
+      "bytes": 6114,
+      "sha256": "c91b87554db67c36d93c00d247d00f769c7492e4e05f85c03deb38a92cc133a7"
     },
     {
       "archivo": "manifest.py",
-      "bytes": 1707,
-      "sha256": "396d00f8e4a529f68627eb84baaac53bd19cad8d84ae76a065ccfa829d8066da"
+      "bytes": 1799,
+      "sha256": "6af06d2de3ac7342af6ff3fda3c6f694ea3b0a431cf624c58c775120c3e3c87e"
     },
     {
       "archivo": "requirements.txt",
@@ -172,6 +177,16 @@
       "archivo": "Bloque 9/B9_sustentacion.md",
       "bytes": 2833,
       "sha256": "d3804f8f94d67cf1f915675bcd1ffc7b0354b7f697a54217fbc9518e486c6021"
+    },
+    {
+      "archivo": "assets/banner.svg",
+      "bytes": 4197,
+      "sha256": "849fa08db7b80cf8be443183fc7066f3fe0fabae1a693bc70ff5f9221b795281"
+    },
+    {
+      "archivo": "informe/Informe.docx",
+      "bytes": 1718045,
+      "sha256": "cea344163c6f5ccc023250f9d517eb5efcb45908217f672e7f98c91ebc33af67"
     }
   ]
 }

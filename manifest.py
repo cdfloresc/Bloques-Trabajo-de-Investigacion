@@ -34,7 +34,8 @@ def main():
         "Examen_SIS233_Estudiante_LaTeX.pdf",
         "B1_matriz_antecedentes.xlsx",
     }
-    for root, _, files in os.walk(target):
+    for root, dirs, files in os.walk(target):
+        dirs[:] = [d for d in sorted(dirs) if d not in (".git", ".venv", "__pycache__")]
         for fn in sorted(files):
             if fn in skip_files or fn.endswith(".zip"):
                 continue
