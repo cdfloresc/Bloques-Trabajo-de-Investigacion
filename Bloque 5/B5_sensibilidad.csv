@@ -1,0 +1,4 @@
+﻿escenario,n_parches,diferencia_media_ndbi,ic95_inf,ic95_sup,valor_p_wilcoxon,d_cohen,cambia_conclusion
+Principal (todos los parches test),195,-0.12341,-0.12346,-0.12335,8.4994e-34,-340.453,Referencia base
+Sensibilidad 1 (excluyendo anomalia_flag=1),183,-0.12343,-0.12347,-0.12339,7.7937e-32,-494.737,No cambia (p < 0.001)
+Sensibilidad 2 (solo built_ratio >= 0.10),148,-0.12342,-0.12346,-0.12339,4.3092e-26,-626.107,No cambia (p < 0.001)

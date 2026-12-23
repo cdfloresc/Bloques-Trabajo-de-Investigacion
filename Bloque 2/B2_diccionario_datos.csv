@@ -1,0 +1,16 @@
+variable,descripcion,tipo,unidad,valores_permitidos,codigo_faltante
+id,Identificador único del parche de 256x256 píxeles (ej. patch_0000_Puno_Azoguini),string,adimensional,Cadena alfanumérica única según patrón patch_NNNN_Sector,NA
+sector,Nombre del sector crítico de ladera o piedemonte (12 sectores: 6 en Puno y 6 en Juliaca),string,categórica,"Puno_Azoguini, Puno_Machallata, Puno_Pirhua_Pirhua, Puno_Yanamayo, Puno_Salcedo, Puno_Cancharani, Juliaca_Santa_Barbara, Juliaca_Cerro_Monos, Juliaca_Huaynarroque, Juliaca_Espinal, Juliaca_Salida_Arequipa, Juliaca_Cerro_Colorado",NA
+city,Ciudad de estudio a la que pertenece el sector,string,categórica,"Puno, Juliaca",NA
+split,Partición espacial independiente asignada por sector sin solapamiento,string,categórica,"train, val, test",NA
+B2_Blue,"Canal 0 del cubo: banda azul de Sentinel-2 MSI L2A (490 nm) con corrección SCS+C",float32,reflectancia BOA escalada (x10000),[1.0, 10000.0],NaN / 0
+B3_Green,"Canal 1 del cubo: banda verde de Sentinel-2 MSI L2A (560 nm) con corrección SCS+C",float32,reflectancia BOA escalada (x10000),[1.0, 10000.0],NaN / 0
+B4_Red,"Canal 2 del cubo: banda roja de Sentinel-2 MSI L2A (665 nm) con corrección SCS+C",float32,reflectancia BOA escalada (x10000),[1.0, 10000.0],NaN / 0
+B8_NIR,"Canal 3 del cubo: banda infrarrojo cercano de Sentinel-2 MSI L2A (842 nm) con corrección SCS+C",float32,reflectancia BOA escalada (x10000),[1.0, 10000.0],NaN / 0
+B11_SWIR,"Canal 4 del cubo: banda infrarrojo de onda corta 1 de Sentinel-2 MSI L2A (1610 nm, remuestreada a 10 m) con corrección SCS+C",float32,reflectancia BOA escalada (x10000),[1.0, 10000.0],NaN / 0
+DEM_Slope_Deg,Canal 5 del cubo: pendiente topográfica derivada del DEM Copernicus GLO-30 (30 m remuestreado a 10 m),float32,grados sexagesimales (°),[0.0, 60.0],NaN / -9999
+mask,Máscara binaria de verdad terreno de área física construida a 10 m de resolución,uint8,binaria,"0 = fondo (suelo árido/roca/agua), 1 = área construida",255
+shadow,Máscara binaria de sombra orográfica (cos(i) < 0.42 o hillshade < 110),uint8,binaria,"0 = iluminado, 1 = sombra orográfica",255
+built_pixels,Conteo total de píxeles con clase=1 dentro del parche de 256x256 (65536 píxeles),int32,píxeles (100 m2/px),[0, 65536],-1
+built_ratio,Proporción de área construida dentro del parche (built_pixels / 65536),float32,proporción [0-1],[0.0, 1.0],-1.0
+shadow_pixels,Conteo de píxeles bajo condición de sombra orográfica dentro del parche,int32,píxeles,[0, 65536],-1

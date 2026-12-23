@@ -1,0 +1,8 @@
+﻿model_id,label,IoU,F1_Score,Precision,Recall,Overall_Accuracy,Kappa,Shadow_FPR_pct,Mean_Patch_IoU,Std_Patch_IoU,fecha_ejecucion,commit_o_version
+Baseline_NDBI_BSI,Umbral Espectral (NDBI / BSI),10.59,19.16,12.46,41.39,10.59,-0.3327,0.0,10.59,6.87,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+UNet_E1_RGB,U-Net E1: RGB (3 ch),88.71,94.02,89.03,99.59,96.76,0.918,0.0,87.06,5.81,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+UNet_E2_Multispectral,U-Net E2: RGB+NIR+SWIR (5 ch),91.19,95.39,91.23,99.95,97.53,0.9371,0.0,90.56,2.38,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+UNet_E3_Multimodal_DEM,U-Net E3: RGB+NIR+SWIR+Pendiente (6 ch),92.57,96.14,92.62,99.95,97.95,0.9475,0.0,91.97,2.54,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+SegFormer_E1_RGB,SegFormer E1: RGB (3 ch),75.66,86.14,76.01,99.39,91.82,0.8049,0.0,74.18,6.66,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+SegFormer_E2_Multispectral,SegFormer E2: RGB+NIR+SWIR (5 ch),80.77,89.36,80.94,99.74,93.92,0.8517,0.0,79.72,3.69,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)
+SegFormer_E3_Multimodal_DEM,SegFormer E3: RGB+NIR+SWIR+Pendiente (6 ch),78.04,87.67,78.21,99.73,92.82,0.8271,0.0,77.09,3.5,2026-04-28 (verificado 2026-12-21),v1.0.0-calib (sin .git; SHA256 en B3_hashes_crudos.txt)

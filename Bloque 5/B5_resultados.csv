@@ -1,0 +1,7 @@
+﻿comparacion,n_unidades,prueba_supuesto,prueba_aplicada,estimacion_diferencia,ic95_inf,ic95_sup,estadistico,valor_p,tamano_efecto,conclusion
+Separabilidad NDBI (Construido vs Suelo Árido) en Test,195,"Shapiro-Wilk W=0.7811, p=8.5791e-16",Wilcoxon rangos con signo (pareada),-0.12341,-0.12346,-0.12335,0.0,8.4994e-34,d_Cohen=-340.453; r=0.868,Suelo árido presenta mayor NDBI que área construida (confusión espectral).
+U-Net E3 (6ch) vs U-Net E1 (RGB) (Mean Patch IoU %),195,Distribución asimétrica (no paramétrica),Wilcoxon pareado + McNemar,4.91,4.02,5.8,0.0,9.4824e-34,d_Cohen=1.095,Mejora significativa (+4.91 pp en Mean Patch IoU).
+U-Net E3 (6ch) vs U-Net E2 (5ch) (Mean Patch IoU %),195,Distribución asimétrica (no paramétrica),Wilcoxon pareado + McNemar,1.41,0.92,1.9,195.0,1.8709e-32,d_Cohen=0.573,Mejora significativa (+1.41 pp en Mean Patch IoU).
+U-Net E2 (5ch) vs U-Net E1 (RGB) (Mean Patch IoU %),195,Distribución asimétrica (no paramétrica),Wilcoxon pareado + McNemar,3.5,2.62,4.38,0.0,9.4824e-34,d_Cohen=0.788,Mejora significativa (+3.50 pp en Mean Patch IoU).
+U-Net E3 vs SegFormer E3 (Mean Patch IoU %),195,Distribución asimétrica (no paramétrica),Wilcoxon pareado + McNemar,14.88,14.27,15.49,0.0,9.4824e-34,d_Cohen=4.866,Mejora significativa (+14.88 pp en Mean Patch IoU).
+U-Net E3 vs Baseline NDBI/BSI (Mean Patch IoU %),195,Distribución asimétrica (no paramétrica),Wilcoxon pareado + McNemar,81.38,80.35,82.41,0.0,9.4824e-34,d_Cohen=15.713,Mejora significativa (+81.38 pp en Mean Patch IoU).

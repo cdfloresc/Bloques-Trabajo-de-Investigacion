@@ -1,0 +1,6 @@
+﻿paso,operacion,registros_entrada,registros_salida,marcados,excluidos,justificacion_pre_analisis
+1,Lectura de crudos (12 sectores .npy),12,12,0,0,"Verificación dimensional de cubos (6, 1280, 1280)."
+2,Tabla tidy (1 fila = 1 parche),1144,1144,0,0,"Formato tidy (Wickham, 2014) preservando split espacial."
+3,Marcado: baja_cobertura_construida (<2%),1144,1144,72,0,Desbalance extremo (<2%) puede inflar varianza del IoU; se marca sin borrar.
+4,Marcado: pendiente_escarpada (>20°),1144,1144,0,0,Pendientes >20° propensas a distorsión topográfica.
+5,Total marcado (anomalia_flag=1),1144,1144,72,0,Sin exclusiones en el análisis principal; evaluado solo en sensibilidad.
